@@ -1198,13 +1198,13 @@
     pathe "^2.0.3"
     unimport "^6.4.0"
 
-"@nuxt/image@^2.2.0":
-  version "2.2.0"
-  resolved "https://registry.yarnpkg.com/@nuxt/image/-/image-2.2.0.tgz#4e337ba4ed55244499b4a80a56ecf843aca599bf"
-  integrity sha512-NJ0RJS7jKxjylLRyJVZKo3jzwa1OTEPl31A+ixp3MOZfFzObHjiePitxxn/xgvHFahL6LoOkXDQIth2po810KQ==
+"@nuxt/image@^2.2.1":
+  version "2.2.1"
+  resolved "https://registry.yarnpkg.com/@nuxt/image/-/image-2.2.1.tgz#0730fd3979da7e8cd99ccf55d7cbcfcc9eca219f"
+  integrity sha512-i0c3ItU5Cm69uh7VCsgpjOFWp9i2O9BnYv6m+382eI/jM1LVwFlSTz+hz/1eKmGALiRMS/fB7i0DuuKrf2jjVQ==
   dependencies:
     "@noble/hashes" "^2.4.0"
-    "@nuxt/kit" "^4.6.1"
+    "@nuxt/kit" "^4.6.3"
     defu "^6.1.7"
     h3 "^1.15.11"
     image-meta "^0.3.0"
@@ -1214,7 +1214,7 @@
     std-env "^4.3.0"
     ufo "^1.6.4"
   optionalDependencies:
-    ipx "^4.0.0"
+    ipx "^4.1.0"
 
 "@nuxt/kit@4.6.4":
   version "4.6.4"
@@ -1240,7 +1240,7 @@
     unctx "^3.0.1"
     verkit "^0.5.0"
 
-"@nuxt/kit@^4.5.1", "@nuxt/kit@^4.5.2", "@nuxt/kit@^4.6.1", "@nuxt/kit@^4.6.4":
+"@nuxt/kit@^4.5.1", "@nuxt/kit@^4.5.2", "@nuxt/kit@^4.6.1", "@nuxt/kit@^4.6.3", "@nuxt/kit@^4.6.4":
   version "4.7.1"
   resolved "https://registry.yarnpkg.com/@nuxt/kit/-/kit-4.7.1.tgz#be9dde239e9750e8004996817b822a22a1003668"
   integrity sha512-Eiph7XezuOxO9aCPAkD0sSYqgRI66EKWcXXmeDg2+fni5xc5lVK6WMtVo1FbVnvzp60hyTwcYBkahqoecTpy6Q==
@@ -4759,7 +4759,7 @@ ioredis@^5.11.1:
     redis-parser "3.0.0"
     standard-as-callback "2.1.0"
 
-ipx@^4.0.0:
+ipx@^4.1.0:
   version "4.1.0"
   resolved "https://registry.yarnpkg.com/ipx/-/ipx-4.1.0.tgz#6f50d2e904b899722c7e06db02dc49d284ea2642"
   integrity sha512-3Uk9EaCxvuo0orcwrQVbRO2TwM8oNbpP6hDBtBKwdCWK4SV8Z2sLD+2/iK2DKrNGYuOMyhJNQOORojb5rkkaGg==
