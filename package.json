@@ -16,7 +16,7 @@
     "node": "^22.22.3 || >=24.15.0"
   },
   "dependencies": {
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/image": "^2.2.1",
     "@tailwindcss/vite": "^4.3.5",
     "date-fns": "^4.4.0",
